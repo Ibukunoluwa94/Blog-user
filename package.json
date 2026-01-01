@@ -1,0 +1,25 @@
+{
+  "name": "blog-post-new",
+  "version": "1.0.0",
+  "description": "Blog post Assignment",
+  "keywords": [
+    "BlogPost",
+    "Author"
+  ],
+  "license": "ISC",
+  "author": "ShezDebby",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "compression": "^1.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "pg-promise": "^12.3.0"
+  }
+}
